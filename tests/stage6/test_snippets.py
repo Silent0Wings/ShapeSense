@@ -8,6 +8,8 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+import pytest
+
 from src.common.config import class_names, load_config
 from src.stage6_report import snippets as sn
 
@@ -153,6 +155,7 @@ def test_collect_facts_reads_upstream(tmp_path):
     assert "stage4/status.json" not in missing and "stage5/status.json" not in missing
 
 
+@pytest.mark.skipif(not (REPO_ROOT / "phase2_report.tex").is_file(), reason="LaTeX source is local only")
 def test_report_has_fallback_for_every_macro():
     tex = (REPO_ROOT / "phase2_report.tex").read_text(encoding="utf-8")
     for name in sn.MACRO_NAMES:

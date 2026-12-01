@@ -69,6 +69,7 @@ def _bundle():
 
 
 @pytest.mark.skipif(not (ROOT / "export" / "model.onnx").is_file(), reason="needs the Stage 6 bundle")
+@pytest.mark.skipif(not arms.ARMS_MANIFEST.is_file(), reason="needs python -m studio.tools.export_arms")
 def test_primary_arm_probabilities_match_the_shipped_bundle():
     bundle = _bundle()
     out = studio_predict.infer(_drawing(), [ERRORS_ARM])

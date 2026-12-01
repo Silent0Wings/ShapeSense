@@ -1,0 +1,4 @@
+# Check out every file byte for byte, whatever core.autocrlf says. Stage 4 reuses a trained run only when the
+# hash of the Stage 2-4 code matches the one it recorded, and several records are frozen by SHA-256, so a
+# line-ending conversion on checkout would make a clone retrain and fail those checks.
+* -text

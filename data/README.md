@@ -32,7 +32,8 @@ The whole `data_set/` folder is packed into one archive, attached to the GitHub 
 It unpacks to `data_set/` and holds every folder the pipeline reads: the four raw sources (`2D geometric shapes
 dataset/`, `kaggle_reevald/`, `github_handdrawn/`, `quickdraw/`, with `quickdraw_repo/`), the built `unified/` dataset
 that Stage 0 compares a fresh rebuild against, the sealed `fresh_holdout/` and `fresh_holdout_2/` that Stage 5 reads,
-and `kaggle_dinesh/`, which the Stage 1 audit samples even though the source is excluded from training. Rebuild it
+and `kaggle_dinesh/`, which the Stage 1 audit samples even though the source is excluded from training. Its Kaggle
+license is unknown (see [docs/source.md](../docs/source.md)); it is not in the repository and no model uses it. Rebuild it
 with `scripts/make_data_zip.bat`.
 
 An earlier asset, `shapesense_raw_sources_v1.zip`, holds only the four raw sources. Stage 0 fails with it because

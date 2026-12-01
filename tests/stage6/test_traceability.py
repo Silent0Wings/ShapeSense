@@ -10,6 +10,8 @@ from __future__ import annotations
 
 from pathlib import Path
 
+import pytest
+
 from src.stage6_report import traceability as tr
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
@@ -159,6 +161,7 @@ def test_artifacts_dir_override_resolves_inputs(tmp_path):
     assert result["ok"] is False
 
 
+@pytest.mark.skipif(not (REPO_ROOT / "phase2_report.tex").is_file(), reason="LaTeX source is local only")
 def test_phase2_report_has_no_hand_typed_numbers():
     text = (REPO_ROOT / "phase2_report.tex").read_text(encoding="utf-8")
     findings = tr.scan(text)

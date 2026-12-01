@@ -36,6 +36,10 @@ renaming it to `mendeley_elkorchi`. The build script uses the current name.
 |---|---|---|
 | https://www.kaggle.com/datasets/dineshpiyasamara/geometric-shapes-dataset | `data_set/kaggle_dinesh/` (30,000 PNG 200x200 RGB: Circle, Square, Triangle x 10,000) | Kaggle license field reads "Unknown", and it adds only circle/square/triangle, which three other sources already cover. |
 
+`kaggle_dinesh/` is not in the repository. It is inside the `data_set` release archive only because the Stage 1 audit
+samples it; no model is trained or tested on it. Its license is unknown, so reuse it only under the terms its Kaggle
+page gives.
+
 ## Identified, evaluated, not downloaded
 
 | Origin | Why not used |
