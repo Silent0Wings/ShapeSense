@@ -1,0 +1,527 @@
+[
+  {
+    "name": "cv_A0_c0_f0",
+    "settings": {
+      "arm": "A0",
+      "seed": 0,
+      "overrides": {
+        "train.max_epochs": 15,
+        "train.early_stopping_patience": 999
+      },
+      "hparams": {
+        "lr": 0.003,
+        "dropout": 0.4
+      },
+      "fold": [
+        3,
+        0,
+        20261109
+      ]
+    },
+    "val_macro_f1": 93.30489376397395,
+    "best_epoch": 15,
+    "epochs_run": 15,
+    "per_class": {
+      "circle": 95.71428571428571,
+      "ellipse": 86.62207357859532,
+      "triangle": 95.27720739219713,
+      "square": 97.81227946365561,
+      "rectangle": 92.00359389038634,
+      "pentagon": 95.65217391304348,
+      "hexagon": 86.96655132641291,
+      "octagon": 86.50602409638554,
+      "star": 98.22485207100591,
+      "diamond": 98.26989619377163
+    }
+  },
+  {
+    "name": "cv_A0_c0_f1",
+    "settings": {
+      "arm": "A0",
+      "seed": 0,
+      "overrides": {
+        "train.max_epochs": 15,
+        "train.early_stopping_patience": 999
+      },
+      "hparams": {
+        "lr": 0.003,
+        "dropout": 0.4
+      },
+      "fold": [
+        3,
+        1,
+        20261109
+      ]
+    },
+    "val_macro_f1": 92.81145979688019,
+    "best_epoch": 15,
+    "epochs_run": 15,
+    "per_class": {
+      "circle": 95.7983193277311,
+      "ellipse": 85.71428571428571,
+      "triangle": 95.85253456221199,
+      "square": 96.85094471658502,
+      "rectangle": 90.60283687943263,
+      "pentagon": 92.59962049335863,
+      "hexagon": 86.5429234338747,
+      "octagon": 87.94326241134752,
+      "star": 98.80952380952381,
+      "diamond": 97.4003466204506
+    }
+  },
+  {
+    "name": "cv_A0_c0_f2",
+    "settings": {
+      "arm": "A0",
+      "seed": 0,
+      "overrides": {
+        "train.max_epochs": 15,
+        "train.early_stopping_patience": 999
+      },
+      "hparams": {
+        "lr": 0.003,
+        "dropout": 0.4
+      },
+      "fold": [
+        3,
+        2,
+        20261109
+      ]
+    },
+    "val_macro_f1": 92.35413622244728,
+    "best_epoch": 15,
+    "epochs_run": 15,
+    "per_class": {
+      "circle": 95.54770318021201,
+      "ellipse": 85.6175972927242,
+      "triangle": 93.47150259067358,
+      "square": 97.74330042313117,
+      "rectangle": 88.29787234042553,
+      "pentagon": 96.16087751371116,
+      "hexagon": 85.85017835909632,
+      "octagon": 86.37951105937137,
+      "star": 98.09976247030879,
+      "diamond": 96.37305699481865
+    }
+  },
+  {
+    "name": "cv_A0_c1_f0",
+    "settings": {
+      "arm": "A0",
+      "seed": 0,
+      "overrides": {
+        "train.max_epochs": 15,
+        "train.early_stopping_patience": 999
+      },
+      "hparams": {
+        "lr": 0.003,
+        "dropout": 0.2
+      },
+      "fold": [
+        3,
+        0,
+        20261109
+      ]
+    },
+    "val_macro_f1": 92.97989681986982,
+    "best_epoch": 15,
+    "epochs_run": 15,
+    "per_class": {
+      "circle": 95.00713266761768,
+      "ellipse": 84.97409326424871,
+      "triangle": 95.36895674300254,
+      "square": 96.9187675070028,
+      "rectangle": 92.52925292529252,
+      "pentagon": 95.42961608775137,
+      "hexagon": 87.07799767171129,
+      "octagon": 86.4994026284349,
+      "star": 98.92984542211653,
+      "diamond": 97.06390328151986
+    }
+  },
+  {
+    "name": "cv_A0_c1_f1",
+    "settings": {
+      "arm": "A0",
+      "seed": 0,
+      "overrides": {
+        "train.max_epochs": 15,
+        "train.early_stopping_patience": 999
+      },
+      "hparams": {
+        "lr": 0.003,
+        "dropout": 0.2
+      },
+      "fold": [
+        3,
+        1,
+        20261109
+      ]
+    },
+    "val_macro_f1": 93.16901767761023,
+    "best_epoch": 14,
+    "epochs_run": 15,
+    "per_class": {
+      "circle": 95.8448753462604,
+      "ellipse": 85.91800356506239,
+      "triangle": 95.7760814249364,
+      "square": 96.84210526315789,
+      "rectangle": 91.13697403760072,
+      "pentagon": 93.87755102040816,
+      "hexagon": 88.0,
+      "octagon": 87.5,
+      "star": 99.04761904761905,
+      "diamond": 97.7469670710572
+    }
+  },
+  {
+    "name": "cv_A0_c1_f2",
+    "settings": {
+      "arm": "A0",
+      "seed": 0,
+      "overrides": {
+        "train.max_epochs": 15,
+        "train.early_stopping_patience": 999
+      },
+      "hparams": {
+        "lr": 0.003,
+        "dropout": 0.2
+      },
+      "fold": [
+        3,
+        2,
+        20261109
+      ]
+    },
+    "val_macro_f1": 93.12322229983995,
+    "best_epoch": 15,
+    "epochs_run": 15,
+    "per_class": {
+      "circle": 95.62764456981664,
+      "ellipse": 85.12110726643598,
+      "triangle": 93.91752577319588,
+      "square": 97.8932584269663,
+      "rectangle": 89.75957257346394,
+      "pentagon": 97.12230215827338,
+      "hexagon": 88.33333333333333,
+      "octagon": 87.953216374269,
+      "star": 98.45053635280095,
+      "diamond": 97.05372616984403
+    }
+  },
+  {
+    "name": "cv_A0_c2_f0",
+    "settings": {
+      "arm": "A0",
+      "seed": 0,
+      "overrides": {
+        "train.max_epochs": 15,
+        "train.early_stopping_patience": 999
+      },
+      "hparams": {
+        "lr": 0.001,
+        "dropout": 0.4
+      },
+      "fold": [
+        3,
+        0,
+        20261109
+      ]
+    },
+    "val_macro_f1": 91.87228726179451,
+    "best_epoch": 13,
+    "epochs_run": 15,
+    "per_class": {
+      "circle": 93.96735273243435,
+      "ellipse": 81.07255520504732,
+      "triangle": 94.7206560738083,
+      "square": 97.19101123595506,
+      "rectangle": 89.81818181818181,
+      "pentagon": 94.45438282647585,
+      "hexagon": 87.22157092614303,
+      "octagon": 84.75,
+      "star": 98.44311377245509,
+      "diamond": 97.08404802744425
+    }
+  },
+  {
+    "name": "cv_A0_c2_f1",
+    "settings": {
+      "arm": "A0",
+      "seed": 0,
+      "overrides": {
+        "train.max_epochs": 15,
+        "train.early_stopping_patience": 999
+      },
+      "hparams": {
+        "lr": 0.001,
+        "dropout": 0.4
+      },
+      "fold": [
+        3,
+        1,
+        20261109
+      ]
+    },
+    "val_macro_f1": 91.19793691765625,
+    "best_epoch": 14,
+    "epochs_run": 15,
+    "per_class": {
+      "circle": 95.57399723374827,
+      "ellipse": 84.81675392670157,
+      "triangle": 94.31230610134436,
+      "square": 95.95536959553696,
+      "rectangle": 88.01431127012522,
+      "pentagon": 87.98449612403101,
+      "hexagon": 83.9766081871345,
+      "octagon": 86.58823529411765,
+      "star": 98.68891537544697,
+      "diamond": 96.06837606837607
+    }
+  },
+  {
+    "name": "cv_A0_c2_f2",
+    "settings": {
+      "arm": "A0",
+      "seed": 0,
+      "overrides": {
+        "train.max_epochs": 15,
+        "train.early_stopping_patience": 999
+      },
+      "hparams": {
+        "lr": 0.001,
+        "dropout": 0.4
+      },
+      "fold": [
+        3,
+        2,
+        20261109
+      ]
+    },
+    "val_macro_f1": 91.54729533808391,
+    "best_epoch": 15,
+    "epochs_run": 15,
+    "per_class": {
+      "circle": 94.31818181818181,
+      "ellipse": 82.17821782178218,
+      "triangle": 92.69808389435525,
+      "square": 96.31688672689367,
+      "rectangle": 88.74887488748875,
+      "pentagon": 92.3076923076923,
+      "hexagon": 87.48510131108462,
+      "octagon": 86.87572590011614,
+      "star": 98.3372921615202,
+      "diamond": 96.20689655172414
+    }
+  },
+  {
+    "name": "cv_A0_c3_f0",
+    "settings": {
+      "arm": "A0",
+      "seed": 0,
+      "overrides": {
+        "train.max_epochs": 15,
+        "train.early_stopping_patience": 999
+      },
+      "hparams": {
+        "lr": 0.001,
+        "dropout": 0.2
+      },
+      "fold": [
+        3,
+        0,
+        20261109
+      ]
+    },
+    "val_macro_f1": 92.36423517869777,
+    "best_epoch": 13,
+    "epochs_run": 15,
+    "per_class": {
+      "circle": 94.5583038869258,
+      "ellipse": 82.37179487179488,
+      "triangle": 94.23868312757202,
+      "square": 97.1671388101983,
+      "rectangle": 90.14336917562724,
+      "pentagon": 95.13513513513513,
+      "hexagon": 88.24940047961631,
+      "octagon": 86.36911942098915,
+      "star": 98.32535885167464,
+      "diamond": 97.08404802744425
+    }
+  },
+  {
+    "name": "cv_A0_c3_f1",
+    "settings": {
+      "arm": "A0",
+      "seed": 0,
+      "overrides": {
+        "train.max_epochs": 15,
+        "train.early_stopping_patience": 999
+      },
+      "hparams": {
+        "lr": 0.001,
+        "dropout": 0.2
+      },
+      "fold": [
+        3,
+        1,
+        20261109
+      ]
+    },
+    "val_macro_f1": 90.96195741865965,
+    "best_epoch": 14,
+    "epochs_run": 15,
+    "per_class": {
+      "circle": 95.42936288088643,
+      "ellipse": 82.74647887323944,
+      "triangle": 94.91002570694087,
+      "square": 96.22377622377623,
+      "rectangle": 88.35555555555555,
+      "pentagon": 85.5421686746988,
+      "hexagon": 83.4090909090909,
+      "octagon": 87.58949880668258,
+      "star": 98.69513641755634,
+      "diamond": 96.71848013816926
+    }
+  },
+  {
+    "name": "cv_A0_c3_f2",
+    "settings": {
+      "arm": "A0",
+      "seed": 0,
+      "overrides": {
+        "train.max_epochs": 15,
+        "train.early_stopping_patience": 999
+      },
+      "hparams": {
+        "lr": 0.001,
+        "dropout": 0.2
+      },
+      "fold": [
+        3,
+        2,
+        20261109
+      ]
+    },
+    "val_macro_f1": 91.41200791698961,
+    "best_epoch": 14,
+    "epochs_run": 15,
+    "per_class": {
+      "circle": 94.91525423728814,
+      "ellipse": 83.41880341880342,
+      "triangle": 92.82395456892101,
+      "square": 97.3314606741573,
+      "rectangle": 87.57819481680072,
+      "pentagon": 92.45283018867924,
+      "hexagon": 84.82758620689656,
+      "octagon": 86.3529411764706,
+      "star": 98.21215733015495,
+      "diamond": 96.20689655172414
+    }
+  },
+  {
+    "name": "cv_A0_c4_f0",
+    "settings": {
+      "arm": "A0",
+      "seed": 0,
+      "overrides": {
+        "train.max_epochs": 15,
+        "train.early_stopping_patience": 999
+      },
+      "hparams": {
+        "lr": 0.0003,
+        "dropout": 0.2
+      },
+      "fold": [
+        3,
+        0,
+        20261109
+      ]
+    },
+    "val_macro_f1": 88.75792443072636,
+    "best_epoch": 12,
+    "epochs_run": 15,
+    "per_class": {
+      "circle": 92.41672572643515,
+      "ellipse": 78.003120124805,
+      "triangle": 92.39524055871702,
+      "square": 93.36043360433604,
+      "rectangle": 87.7959927140255,
+      "pentagon": 82.23552894211576,
+      "hexagon": 85.11685116851169,
+      "octagon": 83.50877192982456,
+      "star": 97.83132530120481,
+      "diamond": 94.91525423728814
+    }
+  },
+  {
+    "name": "cv_A0_c4_f1",
+    "settings": {
+      "arm": "A0",
+      "seed": 0,
+      "overrides": {
+        "train.max_epochs": 15,
+        "train.early_stopping_patience": 999
+      },
+      "hparams": {
+        "lr": 0.0003,
+        "dropout": 0.2
+      },
+      "fold": [
+        3,
+        1,
+        20261109
+      ]
+    },
+    "val_macro_f1": 88.45781969419085,
+    "best_epoch": 12,
+    "epochs_run": 15,
+    "per_class": {
+      "circle": 93.67088607594937,
+      "ellipse": 77.96052631578948,
+      "triangle": 92.7007299270073,
+      "square": 93.02013422818791,
+      "rectangle": 87.14153561517114,
+      "pentagon": 77.84679089026915,
+      "hexagon": 82.47191011235955,
+      "octagon": 86.26506024096386,
+      "star": 98.45788849347568,
+      "diamond": 95.04273504273505
+    }
+  },
+  {
+    "name": "cv_A0_c4_f2",
+    "settings": {
+      "arm": "A0",
+      "seed": 0,
+      "overrides": {
+        "train.max_epochs": 15,
+        "train.early_stopping_patience": 999
+      },
+      "hparams": {
+        "lr": 0.0003,
+        "dropout": 0.2
+      },
+      "fold": [
+        3,
+        2,
+        20261109
+      ]
+    },
+    "val_macro_f1": 88.99634742954363,
+    "best_epoch": 15,
+    "epochs_run": 15,
+    "per_class": {
+      "circle": 93.16054715622751,
+      "ellipse": 77.34976887519261,
+      "triangle": 90.37348763808522,
+      "square": 95.02762430939227,
+      "rectangle": 85.4054054054054,
+      "pentagon": 86.05577689243027,
+      "hexagon": 83.78995433789954,
+      "octagon": 85.74766355140187,
+      "star": 98.2078853046595,
+      "diamond": 94.84536082474227
+    }
+  }
+]

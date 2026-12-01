@@ -1,0 +1,95 @@
+[
+  {
+    "name": "confirm_A0_s0",
+    "settings": {
+      "arm": "A0",
+      "seed": 0,
+      "overrides": {
+        "train.max_epochs": 60,
+        "train.early_stopping_patience": 999
+      },
+      "hparams": {
+        "lr": 0.003,
+        "dropout": 0.2
+      },
+      "fold": null
+    },
+    "val_macro_f1": 94.13662577394521,
+    "best_epoch": 48,
+    "epochs_run": 60,
+    "per_class": {
+      "circle": 95.68627450980392,
+      "ellipse": 84.24657534246575,
+      "triangle": 96.02076124567473,
+      "square": 97.99196787148594,
+      "rectangle": 93.46733668341709,
+      "pentagon": 99.38650306748467,
+      "hexagon": 90.02217294900221,
+      "octagon": 89.14027149321267,
+      "star": 99.27536231884058,
+      "diamond": 96.12903225806451
+    }
+  },
+  {
+    "name": "confirm_A0_s1",
+    "settings": {
+      "arm": "A0",
+      "seed": 1,
+      "overrides": {
+        "train.max_epochs": 60,
+        "train.early_stopping_patience": 999
+      },
+      "hparams": {
+        "lr": 0.003,
+        "dropout": 0.2
+      },
+      "fold": null
+    },
+    "val_macro_f1": 94.31387704434208,
+    "best_epoch": 50,
+    "epochs_run": 60,
+    "per_class": {
+      "circle": 95.97855227882037,
+      "ellipse": 86.1952861952862,
+      "triangle": 95.95872742906276,
+      "square": 98.12332439678285,
+      "rectangle": 94.0,
+      "pentagon": 98.48942598187311,
+      "hexagon": 89.23076923076923,
+      "octagon": 88.73873873873873,
+      "star": 98.73417721518987,
+      "diamond": 97.6897689768977
+    }
+  },
+  {
+    "name": "confirm_A0_s2",
+    "settings": {
+      "arm": "A0",
+      "seed": 2,
+      "overrides": {
+        "train.max_epochs": 60,
+        "train.early_stopping_patience": 999
+      },
+      "hparams": {
+        "lr": 0.003,
+        "dropout": 0.2
+      },
+      "fold": null
+    },
+    "val_macro_f1": 94.10608663372241,
+    "best_epoch": 44,
+    "epochs_run": 60,
+    "per_class": {
+      "circle": 95.78947368421052,
+      "ellipse": 85.32423208191126,
+      "triangle": 96.48068669527898,
+      "square": 98.12332439678285,
+      "rectangle": 93.48914858096828,
+      "pentagon": 98.78048780487805,
+      "hexagon": 88.646288209607,
+      "octagon": 87.96296296296296,
+      "star": 99.09584086799276,
+      "diamond": 97.36842105263158
+    }
+  }
+]

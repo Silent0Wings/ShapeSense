@@ -1,0 +1,32 @@
+{
+  "run_name": "fs48_2",
+  "arm": "A2",
+  "seed": 2,
+  "hparams": {
+    "lr": 0.003,
+    "dropout": 0.2
+  },
+  "steps_per_epoch": 49,
+  "recipe": "sha256:aa7fa30512fb2d59b44f6177b737bea71916e21426f3e861af27ef874762300f",
+  "device": "cuda",
+  "device_name": "NVIDIA GeForce RTX 3080 Laptop GPU",
+  "excluded_classes": [],
+  "max_epochs": 60,
+  "batch_size": 256,
+  "early_stopping_patience": 999,
+  "selection_metric": "val_macro_f1",
+  "best_epoch": 6,
+  "val_macro_f1": 10.737548224390217,
+  "selection_score": 10.737548224390217,
+  "epochs_run": 60,
+  "pretrain_epochs": 0,
+  "optimizer_steps": 2940,
+  "realized_synthetic_share": 0.12109375,
+  "real_draws_per_step": 225,
+  "clean_per_step": 105,
+  "synthetic_per_step": 31,
+  "n_train": 12405,
+  "n_val": 2819,
+  "n_params": 242250,
+  "seconds": 101.35406089999015
+}
