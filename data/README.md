@@ -12,6 +12,10 @@ Download links and licenses for each source:
 
 Full details: [docs/source.md](../docs/source.md).
 
+The catalog `data_set/unified/catalog.sqlite` (2.9 MB) is committed: for each of the 18,500 images it gives the PNG
+path, the label, the source and the split. The pipeline reads it to find the images; the PNGs themselves come from the
+download below.
+
 ## One-file download
 
 The whole `data_set/` folder is packed into one archive, attached to the GitHub release `data_set`:
