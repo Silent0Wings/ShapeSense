@@ -9,15 +9,15 @@ Worksheet rows: [`llm_comparison/attribution_worksheet.csv`](llm_comparison/attr
 
 | Course stage | CRISP-DM phase | ShapeSense stage | Repository evidence | Live page | Worksheet rows |
 |---|---|---|---|---|---|
-| 0. Data discovery (optional) | Business understanding, Data understanding | Phase 1 source search | [`docs/source.md`](../docs/source.md), [`docs/data_sets.md`](../docs/data_sets.md), [`phase1_report.pdf`](../phase1_report.pdf) | `business.html` | 7 decisions (S01 to S07) |
-| 1. Data integration | Data understanding, Data preparation | Stage 1 data freeze | [`stages/stage_1.md`](../stages/stage_1.md), `src/stage1_freeze/` | `stage1.html` | 2 failures, 3 changes |
+| 0. Data discovery (optional) | Business understanding, Data understanding | Phase 1 source search | [`docs/source.md`](../docs/source.md), [`docs/data_sets.md`](../docs/data_sets.md) | `business.html` | 7 decisions (S01 to S07) |
+| 1. Data integration | Data understanding, Data preparation | Stage 1 data freeze | `src/stage1_freeze/` | `stage1.html` | 2 failures, 3 changes |
 | 2. Data preparation: cleaning | Data preparation | Stage 1 data freeze | [`docs/crisp_dm/iteration_1_quickdraw_diamonds.json`](../docs/crisp_dm/iteration_1_quickdraw_diamonds.json) | `stage1.html`, `iteration1.html` | 1 failure, 1 change |
-| 2. Data preparation: transformation | Data preparation | Stage 2 augmentation, Stage 3 synthetic generator | [`stages/stage_2.md`](../stages/stage_2.md), [`stages/stage_3.md`](../stages/stage_3.md), `docs/crisp_dm/iteration_2/investigation/` | `stage2.html`, `stage3.html` | 4 failures, 7 changes |
+| 2. Data preparation: transformation | Data preparation | Stage 2 augmentation, Stage 3 synthetic generator | `src/stage2_augment/`, `src/stage3_synth/`, `docs/crisp_dm/iteration_2/investigation/` | `stage2.html`, `stage3.html` | 4 failures, 7 changes |
 | 2. Data preparation: feature selection | Data preparation | Input representation & 48 px resolution search (`scripts/improvement_table.py fs`) | [`results/improvement_table.csv`](improvement_table.csv), [`prompts/2_data_preparation/feature_selection/`](../prompts/2_data_preparation/feature_selection/) | `stage1.html`, `experiments.html` | 1 failure (F32), 2 changes |
-| 3. Modeling | Modeling | Stage 4 training | [`stages/stage_4.md`](../stages/stage_4.md), `docs/crisp_dm/iteration_2/search/`, `docs/crisp_dm/iteration_3/search/` | `stage4.html`, `experiments.html` | 13 failures, 18 changes |
-| 4. Testing | Evaluation | Stage 5 evaluation | [`stages/stage_5.md`](../stages/stage_5.md), `docs/crisp_dm/iteration_2/preregistration.md`, `docs/crisp_dm/iteration_3/preregistration.md` | `stage5.html`, `robustness.html` | 3 failures, 10 changes |
-| (not a course stage) | Deployment | Stage 6 report and export, Stage 7 site | [`stages/stage_6.md`](../stages/stage_6.md), [`stages/stage_7.md`](../stages/stage_7.md) | `stage6.html` | 8 failures, 18 changes |
-| (supports Testing and Verification) | - | Stage 0 infrastructure: guards, hash cache, code migration check | [`stages/stage_0.md`](../stages/stage_0.md), `src/stage0_infra/` | `stage0.html` | - |
+| 3. Modeling | Modeling | Stage 4 training | `src/stage4_train/`, `docs/crisp_dm/iteration_2/search/`, `docs/crisp_dm/iteration_3/search/` | `stage4.html`, `experiments.html` | 13 failures, 18 changes |
+| 4. Testing | Evaluation | Stage 5 evaluation | `src/stage5_eval/`, `docs/crisp_dm/iteration_2/preregistration.md`, `docs/crisp_dm/iteration_3/preregistration.md` | `stage5.html`, `robustness.html` | 3 failures, 10 changes |
+| (not a course stage) | Deployment | Stage 6 report and export, Stage 7 site | `src/stage6_report/`, `ShapeSense_Deployed` repository | `stage6.html` | 8 failures, 18 changes |
+| (supports Testing and Verification) | - | Stage 0 infrastructure: guards, hash cache, code migration check | `src/stage0_infra/` | `stage0.html` | - |
 
 The three CRISP-DM iterations cut across the stages: [`docs/crisp_dm/README.md`](../docs/crisp_dm/README.md),
 `iterations.html`, `iteration1.html`, `iteration2.html`, `experiments.html`.

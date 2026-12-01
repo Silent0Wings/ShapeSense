@@ -26,17 +26,15 @@ images, 95% CI [8.89, 9.53]. On clean images the gain is small, and the holdout
 uses sources seen in training.
 
 The studio also offers an equal-weight "All models vote" option, with no claimed
-score. The last step is a frozen public dashboard, which starts only when every
-gate in [`stages/stage_7.md`](stages/stage_7.md) is met.
+score. The last step is a frozen public dashboard, built in the separate
+`ShapeSense_Deployed` repository and live at <https://shapesense-ten.vercel.app>.
 
 **Start with [`docs/crisp_dm/README.md`](docs/crisp_dm/README.md)**, the record
 of each iteration and every decision. The detailed findings are in
 [`docs/crisp_dm/iteration_log.json`](docs/crisp_dm/iteration_log.json), and the
 report inputs of closed iterations are frozen under `docs/crisp_dm/iteration_N/`.
 
-The full plan is [`implementation.md`](implementation.md); each stage owner
-has a brief in [`stages/`](stages/). This README takes a new teammate from a
-fresh copy of the repository to a running pipeline.
+This README takes a new teammate from a fresh copy of the repository to a running pipeline.
 
 ## COMP 333 final project: LLM-assisted pipeline
 
@@ -57,7 +55,7 @@ fresh copy of the repository to a running pipeline.
 | [`prompts/`](prompts/) | Prompts and LLM responses by stage and by LLM |
 | [`notebooks/`](notebooks/) | Copy of the final Colab notebook |
 | [`results/`](results/) | Improvement table, Phase 2 results, LLM comparison, verification |
-| [`slides.pdf`](slides.pdf) | Presentation slides (source: [`slides/slides.html`](slides/slides.html)) |
+| [`slides.pdf`](slides.pdf) | Presentation slides (source: [`web/deck.html`](https://github.com/Silent0Wings/ShapeSense_Deployed/blob/main/web/deck.html) in `ShapeSense_Deployed`) |
 
 ## 1. Prerequisites
 
@@ -140,8 +138,7 @@ sweep starts.
 
 ## 5. Stages, owners and artifacts
 
-Owners are assigned from `team.json`; until then `CODEOWNERS` holds
-placeholders.
+Owners are not assigned; `CODEOWNERS` holds placeholders.
 
 | Stage | Code | Main outputs | Owner |
 |---|---|---|---|
@@ -152,7 +149,7 @@ placeholders.
 | 4 Training | `src/stage4_train/` | `artifacts/stage4/<arm>_<seed>/`, baselines, tuning, benchmark | ______ |
 | 5 Evaluation | `src/stage5_eval/` | `artifacts/stage5/` tables, figures, verdict | ______ |
 | 6 Report | `src/stage6_report/`, `dashboard/`, `demo/`, `export/` | Phase 2 report PDF, `export/` bundle | ______ |
-| 7 Frozen public dashboard | `deployment/` (not created yet) | Static Vercel site with live ONNX models, built only after every gate in `stages/stage_7.md`, including user approval | ______ |
+| 7 Frozen public dashboard | `ShapeSense_Deployed` repository | Static Vercel site with live ONNX models, live at <https://shapesense-ten.vercel.app> | ______ |
 
 Rules every stage follows (enforced, not by convention):
 
@@ -177,10 +174,9 @@ src/stage2..6_*/    one package per stage, entry point run.py
 tests/              pytest: contracts/ (public interfaces) and one folder per stage
 dashboard/ demo/ export/   presentation layer and the exported model bundle
 studio/             the interactive dashboard (FastAPI and static pages)
-stages/             one brief per stage, including Stage 7
 docs/crisp_dm/      CRISP-DM record, iteration log, frozen iteration records
 scripts/            run_studio.bat launcher
-artifacts/          stage outputs (gitignored except .gitkeep)
+artifacts/          stage outputs (gitignored; the pipeline creates each stage folder)
 ignore/             tracker (todo.md) and implementation plans (plan/)
 ```
 
