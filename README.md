@@ -176,7 +176,8 @@ dashboard/ demo/ export/   presentation layer and the exported model bundle
 studio/             the interactive dashboard (FastAPI and static pages)
 docs/crisp_dm/      CRISP-DM record, iteration log, frozen iteration records
 scripts/            run_studio.bat launcher
-artifacts/          stage outputs (gitignored; the pipeline creates each stage folder)
+artifacts/          stage outputs (gitignored; the pipeline creates each stage folder), except the
+                    25 trained runs in artifacts/stage4/<arm>_<seed>/, which Stage 4 reuses instead of retraining
 ignore/             tracker (todo.md) and implementation plans (plan/)
 ```
 
