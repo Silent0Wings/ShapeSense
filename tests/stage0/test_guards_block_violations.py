@@ -5,6 +5,7 @@ the probe in a `finally` block so a failing test never leaves a violation
 in the tree.
 """
 
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -18,7 +19,9 @@ LINT = [sys.executable, "-c",
 
 
 def _lint() -> subprocess.CompletedProcess:
-    return subprocess.run(LINT, cwd=ROOT, capture_output=True, text=True)
+    env = {**os.environ, "PYTHONIOENCODING": "utf-8"}  # lint-imports prints non-ASCII; cp1252 cannot decode it
+    return subprocess.run(LINT, cwd=ROOT, capture_output=True, text=True, encoding="utf-8",
+                          errors="replace", env=env)
 
 
 def _with_probe(rel: str, code: str):
