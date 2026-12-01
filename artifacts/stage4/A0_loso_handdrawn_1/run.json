@@ -1,0 +1,34 @@
+{
+  "run_name": "A0_loso_handdrawn_1",
+  "arm": "A0",
+  "seed": 1,
+  "hparams": {
+    "lr": 0.003,
+    "dropout": 0.2
+  },
+  "steps_per_epoch": 49,
+  "recipe": "sha256:99ae85c454862bd1c5c6e2c90cba90de4f05600f6b4f01f9434ce3a1b53fca74",
+  "device": "cuda",
+  "device_name": "NVIDIA GeForce RTX 3080 Laptop GPU",
+  "excluded_classes": [
+    1
+  ],
+  "max_epochs": 60,
+  "batch_size": 256,
+  "early_stopping_patience": 999,
+  "selection_metric": "val_macro_f1",
+  "best_epoch": 35,
+  "val_macro_f1": 96.8188102797677,
+  "selection_score": 96.8188102797677,
+  "epochs_run": 60,
+  "pretrain_epochs": 0,
+  "optimizer_steps": 2940,
+  "realized_synthetic_share": 0.0,
+  "real_draws_per_step": 256,
+  "clean_per_step": 0,
+  "synthetic_per_step": 0,
+  "n_train": 10304,
+  "n_val": 2371,
+  "n_params": 242250,
+  "seconds": 105.67622129997471
+}
