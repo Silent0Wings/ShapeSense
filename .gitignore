@@ -23,10 +23,7 @@ data_set/
 
 # Pipeline stage outputs (small metadata can be force-added when the
 # report needs it)
-artifacts/*
-!artifacts/*/
-artifacts/*/*
-!artifacts/*/.gitkeep
+artifacts/
 
 # Python
 __pycache__/
@@ -46,6 +43,21 @@ export/model_card.json
 
 # Generated report outputs
 phase2_report.pdf
+*.tex
+
+# ONNX copies of the improvement-table models (local only)
+models/
+
+results/phase2_snapshot/iteration1.json
+results/phase2_snapshot/robustness.json
+results/phase2_snapshot/exp_batchnorm.json
+results/phase2_snapshot/exp_budget.json
+results/phase2_snapshot/exp_equal_real.json
+results/phase2_snapshot/exp_one_transform_on.json
+results/phase2_snapshot/exp_scarcity.json
+results/phase2_snapshot/exp_val_vs_test.json
+results/phase2_snapshot/exp_vote_check.json
+prompts/1_data_integration/cross_critique/01_A01_per-class-test-counts-are-never-checked-agai.md
 ignore/
 
 # Local commit tooling (never committed)
