@@ -1,0 +1,11 @@
+Rows: 18500
+
+source_id -> domain: 4 groups, HOLDS
+source_id -> license: 4 groups, HOLDS
+(source_id, original_label) -> label_id: 22 groups, HOLDS
+label_id -> label_name: 10 groups, HOLDS
+image_id -> (path, split): 18500 groups, HOLDS
+source_id -> (native_width, native_height): 4 groups, HOLDS
+
+--- Injected-violation test ---
+1 injected row -> 1 violating group(s): {('github_handdrawn', 'ellipse'): {('1',), ('999',)}}
