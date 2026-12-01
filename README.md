@@ -178,7 +178,10 @@ docs/crisp_dm/      CRISP-DM record, iteration log, frozen iteration records
 scripts/            run_studio.bat launcher
 artifacts/          stage outputs (gitignored; the pipeline creates each stage folder), except the
                     trained Stage 4 runs (artifacts/stage4/<arm>_<seed>/, the *_loso_handdrawn_* runs and
-                    baselines/), which Stage 4 reuses instead of retraining
+                    baselines/), which Stage 4 reuses instead of retraining; the tuning search record
+                    (artifacts/stage4/tuning_iter3/*.json, winners.json read by Stage 4); the improvement-table
+                    runs (artifacts/improvement/, read by scripts/improvement_table.py); and
+                    artifacts/test_access.log, the record of every sealed-test read
 ignore/             tracker (todo.md) and implementation plans (plan/)
 ```
 

@@ -1,0 +1,770 @@
+[
+  {
+    "name": "shares_t00",
+    "settings": {
+      "arm": "A2",
+      "seed": 0,
+      "overrides": {
+        "train.max_epochs": 60,
+        "train.early_stopping_patience": 999,
+        "augment.rotate_deg": 15,
+        "augment.scale": [
+          0.938,
+          1.051
+        ],
+        "augment.nonuniform_scale": 0.125,
+        "augment.shear_deg": 2.0,
+        "augment.translate_px": 2.3,
+        "augment.noise_p": 0.449,
+        "augment.blur_p": 0.095,
+        "taxonomy.rotate_limit_deg": {
+          "square": 15,
+          "rectangle": 15,
+          "diamond": 15
+        },
+        "arms.A2.synthetic_fraction": 0.252,
+        "synth.radius_px": [
+          15.5,
+          27.9
+        ],
+        "synth.center_jitter_px": 2.8,
+        "synth.vertex_jitter_px": 0.9,
+        "synth.ellipse_max_axis_ratio": 2.22,
+        "synth.rectangle_max_side_ratio": 2.19,
+        "synth.diamond_acute_angle_deg": [
+          40.0,
+          63.1
+        ],
+        "synth.star_inner_ratio": [
+          0.366,
+          0.567
+        ],
+        "arms.A2.clean_fraction": 0.205
+      },
+      "hparams": {
+        "lr": 0.003,
+        "dropout": 0.2
+      },
+      "fold": null
+    },
+    "val_macro_f1": 95.37491214680159,
+    "best_epoch": 54,
+    "epochs_run": 60,
+    "per_class": {
+      "circle": 96.59863945578232,
+      "ellipse": 89.7196261682243,
+      "triangle": 97.61694616063548,
+      "square": 97.99196787148594,
+      "rectangle": 92.85714285714286,
+      "pentagon": 100.0,
+      "hexagon": 90.59080962800876,
+      "octagon": 91.03139013452915,
+      "star": 99.6376811594203,
+      "diamond": 97.70491803278688
+    }
+  },
+  {
+    "name": "shares_t01",
+    "settings": {
+      "arm": "A2",
+      "seed": 0,
+      "overrides": {
+        "train.max_epochs": 60,
+        "train.early_stopping_patience": 999,
+        "augment.rotate_deg": 15,
+        "augment.scale": [
+          0.938,
+          1.051
+        ],
+        "augment.nonuniform_scale": 0.125,
+        "augment.shear_deg": 2.0,
+        "augment.translate_px": 2.3,
+        "augment.noise_p": 0.449,
+        "augment.blur_p": 0.095,
+        "taxonomy.rotate_limit_deg": {
+          "square": 15,
+          "rectangle": 15,
+          "diamond": 15
+        },
+        "arms.A2.synthetic_fraction": 0.32,
+        "synth.radius_px": [
+          15.5,
+          27.9
+        ],
+        "synth.center_jitter_px": 2.8,
+        "synth.vertex_jitter_px": 0.9,
+        "synth.ellipse_max_axis_ratio": 2.22,
+        "synth.rectangle_max_side_ratio": 2.19,
+        "synth.diamond_acute_angle_deg": [
+          40.0,
+          63.1
+        ],
+        "synth.star_inner_ratio": [
+          0.366,
+          0.567
+        ],
+        "arms.A2.clean_fraction": 0.291
+      },
+      "hparams": {
+        "lr": 0.003,
+        "dropout": 0.2
+      },
+      "fold": null
+    },
+    "val_macro_f1": 95.61538089221541,
+    "best_epoch": 58,
+    "epochs_run": 60,
+    "per_class": {
+      "circle": 97.00272479564033,
+      "ellipse": 91.0828025477707,
+      "triangle": 97.8984238178634,
+      "square": 97.86096256684492,
+      "rectangle": 92.96235679214402,
+      "pentagon": 99.69418960244649,
+      "hexagon": 90.9090909090909,
+      "octagon": 90.74492099322799,
+      "star": 99.6376811594203,
+      "diamond": 98.36065573770492
+    }
+  },
+  {
+    "name": "shares_t02",
+    "settings": {
+      "arm": "A2",
+      "seed": 0,
+      "overrides": {
+        "train.max_epochs": 60,
+        "train.early_stopping_patience": 999,
+        "augment.rotate_deg": 15,
+        "augment.scale": [
+          0.938,
+          1.051
+        ],
+        "augment.nonuniform_scale": 0.125,
+        "augment.shear_deg": 2.0,
+        "augment.translate_px": 2.3,
+        "augment.noise_p": 0.449,
+        "augment.blur_p": 0.095,
+        "taxonomy.rotate_limit_deg": {
+          "square": 15,
+          "rectangle": 15,
+          "diamond": 15
+        },
+        "arms.A2.synthetic_fraction": 0.281,
+        "synth.radius_px": [
+          15.5,
+          27.9
+        ],
+        "synth.center_jitter_px": 2.8,
+        "synth.vertex_jitter_px": 0.9,
+        "synth.ellipse_max_axis_ratio": 2.22,
+        "synth.rectangle_max_side_ratio": 2.19,
+        "synth.diamond_acute_angle_deg": [
+          40.0,
+          63.1
+        ],
+        "synth.star_inner_ratio": [
+          0.366,
+          0.567
+        ],
+        "arms.A2.clean_fraction": 0.225
+      },
+      "hparams": {
+        "lr": 0.003,
+        "dropout": 0.2
+      },
+      "fold": null
+    },
+    "val_macro_f1": 95.75329620156762,
+    "best_epoch": 51,
+    "epochs_run": 60,
+    "per_class": {
+      "circle": 97.12722298221614,
+      "ellipse": 91.82389937106919,
+      "triangle": 97.46281714785651,
+      "square": 98.00266311584554,
+      "rectangle": 93.55371900826447,
+      "pentagon": 100.0,
+      "hexagon": 91.18279569892474,
+      "octagon": 90.70294784580499,
+      "star": 99.6376811594203,
+      "diamond": 98.03921568627452
+    }
+  },
+  {
+    "name": "shares_t03",
+    "settings": {
+      "arm": "A2",
+      "seed": 0,
+      "overrides": {
+        "train.max_epochs": 60,
+        "train.early_stopping_patience": 999,
+        "augment.rotate_deg": 15,
+        "augment.scale": [
+          0.938,
+          1.051
+        ],
+        "augment.nonuniform_scale": 0.125,
+        "augment.shear_deg": 2.0,
+        "augment.translate_px": 2.3,
+        "augment.noise_p": 0.449,
+        "augment.blur_p": 0.095,
+        "taxonomy.rotate_limit_deg": {
+          "square": 15,
+          "rectangle": 15,
+          "diamond": 15
+        },
+        "arms.A2.synthetic_fraction": 0.328,
+        "synth.radius_px": [
+          15.5,
+          27.9
+        ],
+        "synth.center_jitter_px": 2.8,
+        "synth.vertex_jitter_px": 0.9,
+        "synth.ellipse_max_axis_ratio": 2.22,
+        "synth.rectangle_max_side_ratio": 2.19,
+        "synth.diamond_acute_angle_deg": [
+          40.0,
+          63.1
+        ],
+        "synth.star_inner_ratio": [
+          0.366,
+          0.567
+        ],
+        "arms.A2.clean_fraction": 0.158
+      },
+      "hparams": {
+        "lr": 0.003,
+        "dropout": 0.2
+      },
+      "fold": null
+    },
+    "val_macro_f1": 95.38915929061832,
+    "best_epoch": 51,
+    "epochs_run": 60,
+    "per_class": {
+      "circle": 95.91280653950953,
+      "ellipse": 88.27160493827161,
+      "triangle": 97.1830985915493,
+      "square": 98.26435246995995,
+      "rectangle": 92.96235679214402,
+      "pentagon": 100.0,
+      "hexagon": 91.73913043478261,
+      "octagon": 92.06349206349206,
+      "star": 99.45553539019964,
+      "diamond": 98.03921568627452
+    }
+  },
+  {
+    "name": "shares_t04",
+    "settings": {
+      "arm": "A2",
+      "seed": 0,
+      "overrides": {
+        "train.max_epochs": 60,
+        "train.early_stopping_patience": 999,
+        "augment.rotate_deg": 15,
+        "augment.scale": [
+          0.938,
+          1.051
+        ],
+        "augment.nonuniform_scale": 0.125,
+        "augment.shear_deg": 2.0,
+        "augment.translate_px": 2.3,
+        "augment.noise_p": 0.449,
+        "augment.blur_p": 0.095,
+        "taxonomy.rotate_limit_deg": {
+          "square": 15,
+          "rectangle": 15,
+          "diamond": 15
+        },
+        "arms.A2.synthetic_fraction": 0.153,
+        "synth.radius_px": [
+          15.5,
+          27.9
+        ],
+        "synth.center_jitter_px": 2.8,
+        "synth.vertex_jitter_px": 0.9,
+        "synth.ellipse_max_axis_ratio": 2.22,
+        "synth.rectangle_max_side_ratio": 2.19,
+        "synth.diamond_acute_angle_deg": [
+          40.0,
+          63.1
+        ],
+        "synth.star_inner_ratio": [
+          0.366,
+          0.567
+        ],
+        "arms.A2.clean_fraction": 0.318
+      },
+      "hparams": {
+        "lr": 0.003,
+        "dropout": 0.2
+      },
+      "fold": null
+    },
+    "val_macro_f1": 95.79099865360806,
+    "best_epoch": 55,
+    "epochs_run": 60,
+    "per_class": {
+      "circle": 96.87074829931973,
+      "ellipse": 92.3076923076923,
+      "triangle": 97.70318021201413,
+      "square": 97.73030707610147,
+      "rectangle": 93.67909238249595,
+      "pentagon": 100.0,
+      "hexagon": 91.86813186813187,
+      "octagon": 91.3907284768212,
+      "star": 99.27272727272727,
+      "diamond": 97.0873786407767
+    }
+  },
+  {
+    "name": "shares_t05",
+    "settings": {
+      "arm": "A2",
+      "seed": 0,
+      "overrides": {
+        "train.max_epochs": 60,
+        "train.early_stopping_patience": 999,
+        "augment.rotate_deg": 15,
+        "augment.scale": [
+          0.938,
+          1.051
+        ],
+        "augment.nonuniform_scale": 0.125,
+        "augment.shear_deg": 2.0,
+        "augment.translate_px": 2.3,
+        "augment.noise_p": 0.449,
+        "augment.blur_p": 0.095,
+        "taxonomy.rotate_limit_deg": {
+          "square": 15,
+          "rectangle": 15,
+          "diamond": 15
+        },
+        "arms.A2.synthetic_fraction": 0.162,
+        "synth.radius_px": [
+          15.5,
+          27.9
+        ],
+        "synth.center_jitter_px": 2.8,
+        "synth.vertex_jitter_px": 0.9,
+        "synth.ellipse_max_axis_ratio": 2.22,
+        "synth.rectangle_max_side_ratio": 2.19,
+        "synth.diamond_acute_angle_deg": [
+          40.0,
+          63.1
+        ],
+        "synth.star_inner_ratio": [
+          0.366,
+          0.567
+        ],
+        "arms.A2.clean_fraction": 0.337
+      },
+      "hparams": {
+        "lr": 0.003,
+        "dropout": 0.2
+      },
+      "fold": null
+    },
+    "val_macro_f1": 95.43210971051289,
+    "best_epoch": 52,
+    "epochs_run": 60,
+    "per_class": {
+      "circle": 96.33649932157395,
+      "ellipse": 90.73482428115015,
+      "triangle": 97.72727272727273,
+      "square": 98.1283422459893,
+      "rectangle": 93.61702127659575,
+      "pentagon": 100.0,
+      "hexagon": 90.54945054945055,
+      "octagon": 89.77777777777777,
+      "star": 99.08925318761385,
+      "diamond": 98.36065573770492
+    }
+  },
+  {
+    "name": "shares_t06",
+    "settings": {
+      "arm": "A2",
+      "seed": 0,
+      "overrides": {
+        "train.max_epochs": 60,
+        "train.early_stopping_patience": 999,
+        "augment.rotate_deg": 15,
+        "augment.scale": [
+          0.938,
+          1.051
+        ],
+        "augment.nonuniform_scale": 0.125,
+        "augment.shear_deg": 2.0,
+        "augment.translate_px": 2.3,
+        "augment.noise_p": 0.449,
+        "augment.blur_p": 0.095,
+        "taxonomy.rotate_limit_deg": {
+          "square": 15,
+          "rectangle": 15,
+          "diamond": 15
+        },
+        "arms.A2.synthetic_fraction": 0.229,
+        "synth.radius_px": [
+          15.5,
+          27.9
+        ],
+        "synth.center_jitter_px": 2.8,
+        "synth.vertex_jitter_px": 0.9,
+        "synth.ellipse_max_axis_ratio": 2.22,
+        "synth.rectangle_max_side_ratio": 2.19,
+        "synth.diamond_acute_angle_deg": [
+          40.0,
+          63.1
+        ],
+        "synth.star_inner_ratio": [
+          0.366,
+          0.567
+        ],
+        "arms.A2.clean_fraction": 0.216
+      },
+      "hparams": {
+        "lr": 0.003,
+        "dropout": 0.2
+      },
+      "fold": null
+    },
+    "val_macro_f1": 95.19989095205028,
+    "best_epoch": 54,
+    "epochs_run": 60,
+    "per_class": {
+      "circle": 96.29629629629629,
+      "ellipse": 88.61538461538461,
+      "triangle": 97.36842105263158,
+      "square": 97.86096256684492,
+      "rectangle": 93.26765188834155,
+      "pentagon": 100.0,
+      "hexagon": 90.30837004405286,
+      "octagon": 90.46563192904657,
+      "star": 99.45553539019964,
+      "diamond": 98.36065573770492
+    }
+  },
+  {
+    "name": "shares_t07",
+    "settings": {
+      "arm": "A2",
+      "seed": 0,
+      "overrides": {
+        "train.max_epochs": 60,
+        "train.early_stopping_patience": 999,
+        "augment.rotate_deg": 15,
+        "augment.scale": [
+          0.938,
+          1.051
+        ],
+        "augment.nonuniform_scale": 0.125,
+        "augment.shear_deg": 2.0,
+        "augment.translate_px": 2.3,
+        "augment.noise_p": 0.449,
+        "augment.blur_p": 0.095,
+        "taxonomy.rotate_limit_deg": {
+          "square": 15,
+          "rectangle": 15,
+          "diamond": 15
+        },
+        "arms.A2.synthetic_fraction": 0.191,
+        "synth.radius_px": [
+          15.5,
+          27.9
+        ],
+        "synth.center_jitter_px": 2.8,
+        "synth.vertex_jitter_px": 0.9,
+        "synth.ellipse_max_axis_ratio": 2.22,
+        "synth.rectangle_max_side_ratio": 2.19,
+        "synth.diamond_acute_angle_deg": [
+          40.0,
+          63.1
+        ],
+        "synth.star_inner_ratio": [
+          0.366,
+          0.567
+        ],
+        "arms.A2.clean_fraction": 0.113
+      },
+      "hparams": {
+        "lr": 0.003,
+        "dropout": 0.2
+      },
+      "fold": null
+    },
+    "val_macro_f1": 95.34530810261221,
+    "best_epoch": 54,
+    "epochs_run": 60,
+    "per_class": {
+      "circle": 96.3265306122449,
+      "ellipse": 89.52380952380952,
+      "triangle": 97.36379613356766,
+      "square": 97.73635153129162,
+      "rectangle": 92.78688524590164,
+      "pentagon": 100.0,
+      "hexagon": 91.30434782608695,
+      "octagon": 91.23595505617978,
+      "star": 99.45553539019964,
+      "diamond": 97.71986970684038
+    }
+  },
+  {
+    "name": "shares_t08",
+    "settings": {
+      "arm": "A2",
+      "seed": 0,
+      "overrides": {
+        "train.max_epochs": 60,
+        "train.early_stopping_patience": 999,
+        "augment.rotate_deg": 15,
+        "augment.scale": [
+          0.938,
+          1.051
+        ],
+        "augment.nonuniform_scale": 0.125,
+        "augment.shear_deg": 2.0,
+        "augment.translate_px": 2.3,
+        "augment.noise_p": 0.449,
+        "augment.blur_p": 0.095,
+        "taxonomy.rotate_limit_deg": {
+          "square": 15,
+          "rectangle": 15,
+          "diamond": 15
+        },
+        "arms.A2.synthetic_fraction": 0.306,
+        "synth.radius_px": [
+          15.5,
+          27.9
+        ],
+        "synth.center_jitter_px": 2.8,
+        "synth.vertex_jitter_px": 0.9,
+        "synth.ellipse_max_axis_ratio": 2.22,
+        "synth.rectangle_max_side_ratio": 2.19,
+        "synth.diamond_acute_angle_deg": [
+          40.0,
+          63.1
+        ],
+        "synth.star_inner_ratio": [
+          0.366,
+          0.567
+        ],
+        "arms.A2.clean_fraction": 0.146
+      },
+      "hparams": {
+        "lr": 0.003,
+        "dropout": 0.2
+      },
+      "fold": null
+    },
+    "val_macro_f1": 95.43920546437745,
+    "best_epoch": 47,
+    "epochs_run": 60,
+    "per_class": {
+      "circle": 96.88768606224627,
+      "ellipse": 89.80891719745223,
+      "triangle": 97.80123131046614,
+      "square": 97.74236387782204,
+      "rectangle": 91.98036006546644,
+      "pentagon": 100.0,
+      "hexagon": 90.94922737306844,
+      "octagon": 90.9090909090909,
+      "star": 99.6376811594203,
+      "diamond": 98.67549668874172
+    }
+  },
+  {
+    "name": "shares_t09",
+    "settings": {
+      "arm": "A2",
+      "seed": 0,
+      "overrides": {
+        "train.max_epochs": 60,
+        "train.early_stopping_patience": 999,
+        "augment.rotate_deg": 15,
+        "augment.scale": [
+          0.938,
+          1.051
+        ],
+        "augment.nonuniform_scale": 0.125,
+        "augment.shear_deg": 2.0,
+        "augment.translate_px": 2.3,
+        "augment.noise_p": 0.449,
+        "augment.blur_p": 0.095,
+        "taxonomy.rotate_limit_deg": {
+          "square": 15,
+          "rectangle": 15,
+          "diamond": 15
+        },
+        "arms.A2.synthetic_fraction": 0.352,
+        "synth.radius_px": [
+          15.5,
+          27.9
+        ],
+        "synth.center_jitter_px": 2.8,
+        "synth.vertex_jitter_px": 0.9,
+        "synth.ellipse_max_axis_ratio": 2.22,
+        "synth.rectangle_max_side_ratio": 2.19,
+        "synth.diamond_acute_angle_deg": [
+          40.0,
+          63.1
+        ],
+        "synth.star_inner_ratio": [
+          0.366,
+          0.567
+        ],
+        "arms.A2.clean_fraction": 0.271
+      },
+      "hparams": {
+        "lr": 0.003,
+        "dropout": 0.2
+      },
+      "fold": null
+    },
+    "val_macro_f1": 95.67714369208545,
+    "best_epoch": 59,
+    "epochs_run": 60,
+    "per_class": {
+      "circle": 96.87074829931973,
+      "ellipse": 90.85173501577287,
+      "triangle": 97.53086419753086,
+      "square": 98.39572192513369,
+      "rectangle": 93.6378466557912,
+      "pentagon": 100.0,
+      "hexagon": 91.50326797385621,
+      "octagon": 91.2751677852349,
+      "star": 99.6376811594203,
+      "diamond": 97.06840390879479
+    }
+  },
+  {
+    "name": "shares_t10",
+    "settings": {
+      "arm": "A2",
+      "seed": 0,
+      "overrides": {
+        "train.max_epochs": 60,
+        "train.early_stopping_patience": 999,
+        "augment.rotate_deg": 15,
+        "augment.scale": [
+          0.938,
+          1.051
+        ],
+        "augment.nonuniform_scale": 0.125,
+        "augment.shear_deg": 2.0,
+        "augment.translate_px": 2.3,
+        "augment.noise_p": 0.449,
+        "augment.blur_p": 0.095,
+        "taxonomy.rotate_limit_deg": {
+          "square": 15,
+          "rectangle": 15,
+          "diamond": 15
+        },
+        "arms.A2.synthetic_fraction": 0.105,
+        "synth.radius_px": [
+          15.5,
+          27.9
+        ],
+        "synth.center_jitter_px": 2.8,
+        "synth.vertex_jitter_px": 0.9,
+        "synth.ellipse_max_axis_ratio": 2.22,
+        "synth.rectangle_max_side_ratio": 2.19,
+        "synth.diamond_acute_angle_deg": [
+          40.0,
+          63.1
+        ],
+        "synth.star_inner_ratio": [
+          0.366,
+          0.567
+        ],
+        "arms.A2.clean_fraction": 0.57
+      },
+      "hparams": {
+        "lr": 0.003,
+        "dropout": 0.2
+      },
+      "fold": null
+    },
+    "val_macro_f1": 95.60608836844118,
+    "best_epoch": 50,
+    "epochs_run": 60,
+    "per_class": {
+      "circle": 96.73024523160763,
+      "ellipse": 90.49180327868852,
+      "triangle": 97.46724890829694,
+      "square": 98.1283422459893,
+      "rectangle": 94.09836065573771,
+      "pentagon": 100.0,
+      "hexagon": 91.35254988913526,
+      "octagon": 90.43478260869566,
+      "star": 99.6376811594203,
+      "diamond": 97.71986970684038
+    }
+  },
+  {
+    "name": "shares_t11",
+    "settings": {
+      "arm": "A2",
+      "seed": 0,
+      "overrides": {
+        "train.max_epochs": 60,
+        "train.early_stopping_patience": 999,
+        "augment.rotate_deg": 15,
+        "augment.scale": [
+          0.938,
+          1.051
+        ],
+        "augment.nonuniform_scale": 0.125,
+        "augment.shear_deg": 2.0,
+        "augment.translate_px": 2.3,
+        "augment.noise_p": 0.449,
+        "augment.blur_p": 0.095,
+        "taxonomy.rotate_limit_deg": {
+          "square": 15,
+          "rectangle": 15,
+          "diamond": 15
+        },
+        "arms.A2.synthetic_fraction": 0.198,
+        "synth.radius_px": [
+          15.5,
+          27.9
+        ],
+        "synth.center_jitter_px": 2.8,
+        "synth.vertex_jitter_px": 0.9,
+        "synth.ellipse_max_axis_ratio": 2.22,
+        "synth.rectangle_max_side_ratio": 2.19,
+        "synth.diamond_acute_angle_deg": [
+          40.0,
+          63.1
+        ],
+        "synth.star_inner_ratio": [
+          0.366,
+          0.567
+        ],
+        "arms.A2.clean_fraction": 0.411
+      },
+      "hparams": {
+        "lr": 0.003,
+        "dropout": 0.2
+      },
+      "fold": null
+    },
+    "val_macro_f1": 95.73631855725843,
+    "best_epoch": 55,
+    "epochs_run": 60,
+    "per_class": {
+      "circle": 97.13506139154161,
+      "ellipse": 91.42857142857143,
+      "triangle": 97.7152899824253,
+      "square": 97.86666666666666,
+      "rectangle": 92.98531810766721,
+      "pentagon": 100.0,
+      "hexagon": 91.50326797385621,
+      "octagon": 91.92825112107623,
+      "star": 99.09584086799276,
+      "diamond": 97.70491803278688
+    }
+  }
+]
