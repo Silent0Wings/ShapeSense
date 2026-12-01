@@ -1,0 +1,32 @@
+{
+  "run_name": "A1_4",
+  "arm": "A1",
+  "seed": 4,
+  "hparams": {
+    "lr": 0.003,
+    "dropout": 0.2
+  },
+  "steps_per_epoch": 49,
+  "recipe": "sha256:e2c6a2033a289c6f00b87388debad73244d97ac33c70fff056ec61e1f03e2781",
+  "device": "cuda",
+  "device_name": "NVIDIA GeForce RTX 3080 Laptop GPU",
+  "excluded_classes": [],
+  "max_epochs": 60,
+  "batch_size": 256,
+  "early_stopping_patience": 999,
+  "selection_metric": "val_macro_f1",
+  "best_epoch": 51,
+  "val_macro_f1": 95.38056938919549,
+  "selection_score": 95.38056938919549,
+  "epochs_run": 60,
+  "pretrain_epochs": 0,
+  "optimizer_steps": 2940,
+  "realized_synthetic_share": 0.0,
+  "real_draws_per_step": 256,
+  "clean_per_step": 0,
+  "synthetic_per_step": 0,
+  "n_train": 12405,
+  "n_val": 2819,
+  "n_params": 242250,
+  "seconds": 95.44008899998153
+}
