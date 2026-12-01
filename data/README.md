@@ -12,9 +12,14 @@ Download links and licenses for each source:
 
 Full details: [docs/source.md](../docs/source.md).
 
-The catalog `data_set/unified/catalog.sqlite` (2.9 MB) is committed: for each of the 18,500 images it gives the PNG
-path, the label, the source and the split. The pipeline reads it to find the images; the PNGs themselves come from the
-download below.
+The repository holds what training and evaluation read:
+
+- `data_set/unified/`: the 18,500 standardized PNGs (`train/`, `val/`, `test/`), `catalog.sqlite` (path, label,
+  source and split of each image), `metadata.csv`, `summary.json` and `rejects.csv`;
+- `data_set/fresh_holdout/` and `data_set/fresh_holdout_2/`: the two 4,500-image holdouts that Stage 5 reads;
+- `data_set/build_log.txt`, `fd_log.txt` and `master_metadata_sample.csv`.
+
+The raw sources, which only the Stage 0 rebuild and the Stage 1 audit read, come from the download below.
 
 ## One-file download
 

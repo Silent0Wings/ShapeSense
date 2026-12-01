@@ -1,0 +1,85 @@
+github_handdrawn   ellipse    kept 1000
+github_handdrawn   rectangle  kept 1000
+github_handdrawn   triangle   kept 1000
+kaggle_reevald     circle     kept 1000
+kaggle_reevald     diamond    kept 1000
+kaggle_reevald     rectangle  kept 1000
+kaggle_reevald     square     kept 1000
+kaggle_reevald     triangle   kept 1000
+mendeley_elkorchi  circle     kept 1000
+mendeley_elkorchi  hexagon    kept 1000
+mendeley_elkorchi  octagon    kept 1000
+mendeley_elkorchi  pentagon   kept 1000
+mendeley_elkorchi  square     kept 1000
+mendeley_elkorchi  star       kept 1000
+mendeley_elkorchi  triangle   kept 1000
+quickdraw          circle     kept 500
+quickdraw          diamond    kept 500
+quickdraw          hexagon    kept 500
+quickdraw          octagon    kept 500
+quickdraw          square     kept 500
+quickdraw          star       kept 500
+quickdraw          triangle   kept 500
+{
+  "kept": 18500,
+  "by_split": {
+    "train": 12761,
+    "test": 2849,
+    "val": 2890
+  },
+  "by_label": {
+    "ellipse": 1000,
+    "rectangle": 2000,
+    "triangle": 3500,
+    "circle": 2500,
+    "diamond": 1500,
+    "square": 2500,
+    "hexagon": 1500,
+    "octagon": 1500,
+    "pentagon": 1000,
+    "star": 1500
+  },
+  "by_source": {
+    "github_handdrawn": 3000,
+    "kaggle_reevald": 5000,
+    "mendeley_elkorchi": 7000,
+    "quickdraw": 3500
+  },
+  "outline_redrawn": {
+    "github_handdrawn": 2267,
+    "kaggle_reevald": 2228,
+    "mendeley_elkorchi": 7000,
+    "quickdraw": 995
+  },
+  "rejected": {
+    "('mendeley_elkorchi', 'no_contrast')": 1
+  },
+  "exact_duplicates_removed": {
+    "github_handdrawn": 1,
+    "mendeley_elkorchi": 31
+  },
+  "near_duplicate_images_grouped": 2972,
+  "test_by_label": {
+    "ellipse": 150,
+    "rectangle": 300,
+    "triangle": 572,
+    "circle": 375,
+    "diamond": 225,
+    "square": 375,
+    "hexagon": 225,
+    "octagon": 225,
+    "pentagon": 157,
+    "star": 245
+  },
+  "dropped_out_of_taxonomy": {
+    "('kaggle_reevald', 'kite')": 2500,
+    "('kaggle_reevald', 'parallelogram')": 2500,
+    "('kaggle_reevald', 'trapezoid')": 2500,
+    "('mendeley_elkorchi', 'Heptagon')": 10000,
+    "('mendeley_elkorchi', 'Nonagon')": 10000,
+    "('github_handdrawn', 'other')": 7287
+  },
+  "catalog_tables": 5,
+  "catalog_columns": 18,
+  "disk_mb": 12.1
+}
