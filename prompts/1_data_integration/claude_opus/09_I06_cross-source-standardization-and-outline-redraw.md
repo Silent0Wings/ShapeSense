@@ -1,7 +1,6 @@
 
 
 >
-> **Evidence file** for this entry, quoting the saved LLM output verbatim: [10_evidence_standardize-and-merge-sources.md](10_evidence_standardize-and-merge-sources.md), [04_evidence_opus-grounds-gemini-integration-plan.md](../cross_critique/04_evidence_opus-grounds-gemini-integration-plan.md)
 
 # 1_data_integration - I06: Stage 1 pixel standardization vs destructive outline redraw 
 

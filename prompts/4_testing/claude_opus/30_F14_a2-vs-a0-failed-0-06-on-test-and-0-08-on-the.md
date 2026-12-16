@@ -1,5 +1,4 @@
 # 4_testing - F14: A2 vs A0 failed: +0.06 on test and +0.08 on the fresh holdout, both CIs include 0. ()
-[33_real_iteration-2-plan-tuning-and-a2.md](../../3_modeling/claude_opus/33_real_iteration-2-plan-tuning-and-a2.md)
 
 - LLM: Opus 5.5 (`opus_medium_5.5`)
 - Category: Two-LLM comparison. Gemini 4 Neon answer to the same prompt: [../gemini_4_neon/31_F14_a2-vs-a0-failed-0-06.md](../gemini_4_neon/31_F14_a2-vs-a0-failed-0-06.md)

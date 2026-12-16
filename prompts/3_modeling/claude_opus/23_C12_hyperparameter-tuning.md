@@ -1,5 +1,5 @@
 # 3_modeling - C12: Hyperparameter tuning 
-[33_real_iteration-2-plan-tuning-and-a2.md](33_real_iteration-2-plan-tuning-and-a2.md), [39_real_full-or-partial-training-in-tuning.md](39_real_full-or-partial-training-in-tuning.md)
+[39_real_full-or-partial-training-in-tuning.md](39_real_full-or-partial-training-in-tuning.md)
 - LLM: Claude Opus 5.5, medium effort 
 - Category: Two-LLM comparison. Other model's answer: [../gemini_4_neon/08_C12_hyperparameter-tuning.md](../gemini_4_neon/08_C12_hyperparameter-tuning.md)
 - Date: 2026-11-09

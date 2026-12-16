@@ -1,5 +1,4 @@
 # 3_modeling - C38: Search winners
-[40_real_iteration-3-search-and-final-retrain.md](40_real_iteration-3-search-and-final-retrain.md)
 - LLM: Claude Opus 5.5, medium effort 
 - Category: Per-stage LLM use, validation and human judgment
 - Date: 2026-11-10

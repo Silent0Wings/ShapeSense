@@ -1,7 +1,6 @@
 
 
 >
-> **Evidence file** for this entry, quoting the saved LLM output verbatim: [13_evidence_stage-1-freeze-and-split-plans.md](13_evidence_stage-1-freeze-and-split-plans.md)
 
 # 1_data_integration - I04: Fail-closed leakage verification and atomic manifest freeze on Windows 
 

@@ -1,7 +1,7 @@
 
 
 >
-> **Evidence file** for this entry, quoting the saved LLM output verbatim: [11_evidence_functional-dependencies.md](../claude_opus/11_evidence_functional-dependencies.md)
+
 # 1_data_integration - I05: Six-constraint FD suite and injected violation negative testing 
 
 - Stage 1 topic: I05

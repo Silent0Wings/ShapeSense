@@ -1,5 +1,4 @@
 # 3_modeling - F06: Augmentation and generator ranges were set by hand, and only A1 was tuned. 
-[33_real_iteration-2-plan-tuning-and-a2.md](33_real_iteration-2-plan-tuning-and-a2.md)
 
 - LLM: Opus 5.5 (`opus_medium_5.5`)
 - Category: Two-LLM comparison. Other model's answer: [../gemini_4_neon/02_F06_augmentation-and-generator-ranges-were-set-b.md](../gemini_4_neon/02_F06_augmentation-and-generator-ranges-were-set-b.md)

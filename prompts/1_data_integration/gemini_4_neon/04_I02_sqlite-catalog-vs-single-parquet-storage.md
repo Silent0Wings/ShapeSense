@@ -1,7 +1,7 @@
 
 
 >
-> **Evidence file** for this entry, quoting the saved LLM output verbatim: [13_evidence_stage-1-freeze-and-split-plans.md](../claude_opus/13_evidence_stage-1-freeze-and-split-plans.md)
+
 # 1_data_integration - I02: Normalized 5-table SQLite catalog vs single wide Parquet manifest 
 
 - Stage 1 topic: I02

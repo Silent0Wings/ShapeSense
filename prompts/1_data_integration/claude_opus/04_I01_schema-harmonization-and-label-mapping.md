@@ -1,7 +1,6 @@
 
 
 >
-> **Evidence file** for this entry, quoting the saved LLM output verbatim: [10_evidence_standardize-and-merge-sources.md](10_evidence_standardize-and-merge-sources.md), [09_evidence_integration-cases-draft.md](../gemini_4_neon/09_evidence_integration-cases-draft.md)
 
 # 1_data_integration - I01: Schema harmonization, label mapping, and geometric ambiguity margins 
 

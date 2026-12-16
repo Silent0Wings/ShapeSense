@@ -1,5 +1,4 @@
 # 3_modeling - C53: One config file per model 
-[42_real_one-config-file-per-model.md](42_real_one-config-file-per-model.md)
 - LLM: Claude Opus 5.5, medium effort 
 - Category: Per-stage LLM use, validation and human judgment
 - Date: 2026-11-10

@@ -1,7 +1,6 @@
 
 
 >
-> **Evidence file** for this entry, quoting the saved LLM output verbatim: [13_evidence_stage-1-freeze-and-split-plans.md](13_evidence_stage-1-freeze-and-split-plans.md), [04_evidence_opus-grounds-gemini-integration-plan.md](../cross_critique/04_evidence_opus-grounds-gemini-integration-plan.md)
 
 # 1_data_integration - I03: Near-duplicate pHash grouping scope and stratified group split balance 
 

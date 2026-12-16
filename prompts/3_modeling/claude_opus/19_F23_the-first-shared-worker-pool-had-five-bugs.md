@@ -1,5 +1,4 @@
 # 3_modeling - F23: The first shared worker pool had five bugs. 
-[36_real_complexity-diagram-and-code-only-audit.md](36_real_complexity-diagram-and-code-only-audit.md)
 
 - LLM: Opus 5.5 (`opus_medium_5.5`)
 - Category: Per-stage LLM use, validation and human judgment

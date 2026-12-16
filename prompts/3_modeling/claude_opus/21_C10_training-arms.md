@@ -1,5 +1,4 @@
 # 3_modeling - C10: Training arms 
-[33_real_iteration-2-plan-tuning-and-a2.md](33_real_iteration-2-plan-tuning-and-a2.md)
 - LLM: Claude Opus 5.5, medium effort 
 - Category: Per-stage LLM use, validation and human judgment
 - Date: 2026-11-09

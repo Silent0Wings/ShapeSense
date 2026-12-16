@@ -1,7 +1,7 @@
 
 
 >
-> **Evidence file** for this entry, quoting the saved LLM output verbatim: [10_evidence_standardize-and-merge-sources.md](../claude_opus/10_evidence_standardize-and-merge-sources.md), [09_evidence_integration-cases-draft.md](09_evidence_integration-cases-draft.md)
+
 # 1_data_integration - I01: Source capping budgets and candidate headroom across 196k raw files 
 
 - Stage 1 topic: I01

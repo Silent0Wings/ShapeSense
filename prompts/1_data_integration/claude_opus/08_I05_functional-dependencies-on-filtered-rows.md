@@ -1,7 +1,6 @@
 
 
 >
-> **Evidence file** for this entry, quoting the saved LLM output verbatim: [11_evidence_functional-dependencies.md](11_evidence_functional-dependencies.md)
 
 # 1_data_integration - I05: Enforcing functional dependencies on post-filter active rows 
 

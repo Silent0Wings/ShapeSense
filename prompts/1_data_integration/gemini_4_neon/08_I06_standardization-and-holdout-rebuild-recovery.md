@@ -1,7 +1,7 @@
 
 
 >
-> **Evidence file** for this entry, quoting the saved LLM output verbatim: [10_evidence_standardize-and-merge-sources.md](../claude_opus/10_evidence_standardize-and-merge-sources.md), [04_evidence_opus-grounds-gemini-integration-plan.md](../cross_critique/04_evidence_opus-grounds-gemini-integration-plan.md)
+
 # 1_data_integration - I06: Non-destructive raster standardization and disjoint holdout rebuild recovery 
 
 - Stage 1 topic: I06

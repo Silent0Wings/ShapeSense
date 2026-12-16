@@ -1,5 +1,4 @@
 # 3_modeling - C32: Repeated search runs 
-[14_real_opus-sub-agents-check-gemini-speed-report.md](../cross_critique/14_real_opus-sub-agents-check-gemini-speed-report.md)
 - LLM: Claude Opus 5.5, medium effort 
 - Category: Per-stage LLM use, validation and human judgment
 - Date: 2026-11-09

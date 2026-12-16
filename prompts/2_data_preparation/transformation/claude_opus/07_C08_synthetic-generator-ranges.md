@@ -1,7 +1,6 @@
 ## 
 
 # 2_data_preparation/transformation - C08: Synthetic generator ranges
-`33_real_iteration-2-plan-tuning-and-a2.md`
 - LLM: Claude Opus 5.5, medium effort 
 - Category: Two-LLM comparison. Other model's answer: `../gemini_4_neon/07_C08_synthetic-generator-ranges.md`
 - Date: 2026-11-09
