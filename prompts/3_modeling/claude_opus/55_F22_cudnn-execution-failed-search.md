@@ -49,7 +49,7 @@ The record leaves the cause "not established", and the literature supports leavi
 The project checked that the GPU still worked, stopped the leftover process and relaunched, and all 66 finished trials carried over. If it happens again, the findings suggest recording the Event Viewer System log (`nvlddmkm`, Event 4101) and the CUDA error type, and rerunning the failing trial with `CUDA_LAUNCH_BLOCKING=1`. Nothing was changed in this pass.
 
 Added 2026-11-20, from an outside second opinion the user shared:
-- **The recorded facts:** the exact error, from the real session export (`38_real_is-training-on-the-right-gpu.md`), was `cuDNN error: CUDNN_STATUS_EXECUTION_FAILED`. The software on the training machine on 2026-11-20 was PyTorch 2.14.1+cu130 (CUDA 13.0), cuDNN 9.24 (`torch.backends.cudnn.version()` = 92400), NVIDIA driver 610.88 and an RTX 3080 Laptop GPU with 8 GB. The versions at the time of the failure were not recorded. The error has not happened again.
+- **The recorded facts:** the exact error, from the training session log, was `cuDNN error: CUDNN_STATUS_EXECUTION_FAILED`. The software on the training machine on 2026-11-20 was PyTorch 2.14.1+cu130 (CUDA 13.0), cuDNN 9.24 (`torch.backends.cudnn.version()` = 92400), NVIDIA driver 610.88 and an RTX 3080 Laptop GPU with 8 GB. The versions at the time of the failure were not recorded. The error has not happened again.
 - **Two more checks for a repeat:**
   - **cuDNN's own API log:** set `CUDNN_LOGLEVEL_DBG=3` and `CUDNN_LOGDEST_DBG=<file>`, then rerun the failing trial. The log shows the first cuDNN call that fails, with its parameters.
   - **`compute-sanitizer --tool memcheck`:** run it on a small reproduction to rule out an invalid memory access that cuDNN only reports later.
