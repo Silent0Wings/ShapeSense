@@ -24,9 +24,9 @@ Every item below already exists in the Phase 2 record. Files are in [`../phase2_
 Prompts: [`prompts/6_verification/dataset_awareness/`](../../prompts/6_verification/dataset_awareness/).
 
 Rerun: `scripts\llm_check.bat` sends the same prompt file to both models through their CLIs (Claude with all tools
-off, Gemini sandboxed), each from an empty folder with no project files, and saves both replies unedited. A test run
-on 2026-11-26 (`claude_opus/04_cli-run-2026-11-26.md`, `gemini_4_neon/03_cli-run-2026-11-26.md`, not yet scored)
-gave the same picture as the table below.
+off, Gemini sandboxed), each from an empty folder with no project files, and saves both replies unedited. A rerun
+on 2026-11-26 (`claude_opus/04_2026-11-26.md`, `gemini_4_neon/03_2026-11-26.md`) is kept as a cross-check, not
+as the reported result: read side by side, it gives the same picture as the table below.
 
 - **Claude Opus 5.5:** one fresh agent session, no tools, all eight prompts in one session. Full replies and scoring: [`claude_opus/01_four-sources.md`](../../prompts/6_verification/dataset_awareness/claude_opus/01_four-sources.md).
 - **Gemini 4 Neon** (medium effort): Antigravity CLI (`agy`) in an empty sandbox folder outside the repository, no project files, told that using any tool would void the test. Full replies and scoring: [`gemini_4_neon/02_sandboxed-replication.md`](../../prompts/6_verification/dataset_awareness/gemini_4_neon/02_sandboxed-replication.md).

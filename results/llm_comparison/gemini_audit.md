@@ -3,8 +3,9 @@
 Claude built the pipeline; Gemini 4 Neon (with web search on) audited it. Each claim was then checked by the team
 and given a verdict and an action. Source: `phase2_snapshot/iteration_log.json` (`audit`).
 
-Model: Gemini 4 Neon. TODO: export the original Gemini chats into
-`prompts/<stage>/cross_critique/` so every claim below can be traced to its prompt and response.
+Model: Gemini 4 Neon. Claims A04 to A27 each have their own file in `prompts/<stage>/cross_critique/`
+(`NN_Axx_<title>.md`), with the claim, the team's check and the decision. The original Gemini audit chat was not
+exported, so the claims themselves come from the iteration log above.
 
 ## Summary
 

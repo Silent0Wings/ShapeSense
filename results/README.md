@@ -104,6 +104,6 @@ Sources: [`phase2_snapshot/comparisons.csv`](phase2_snapshot/comparisons.csv),
 | Folder | Contents | Status |
 |---|---|---|
 | [`stage_map.md`](stage_map.md) | Course stages vs. CRISP-DM phases vs. ShapeSense stages, with evidence and key findings per stage | Done |
-| [`llm_comparison/`](llm_comparison/) | Gemini's audit of the Claude-built pipeline: 27 claims, team verdicts and actions | Done from the record; Gemini chats still to export |
-| [`verification/`](verification/) | How the results were verified, and the dataset-awareness check | Verification done; awareness check still to run |
+| [`llm_comparison/`](llm_comparison/) | Gemini's audit of the Claude-built pipeline: 27 claims, team verdicts and actions | Done: 27 claims from the record; A04 to A27 traced in `prompts/*/cross_critique/` |
+| [`verification/`](verification/) | How the results were verified, and the dataset-awareness check | Done: verification and the dataset-awareness check (Claude and Gemini) |
 | [`direct_llm_prediction/`](direct_llm_prediction/) | Each LLM's direct predictions on the test set vs. the trained model | Done (200 test images: CNN `A2_0` 97.50, Claude Opus 5.5 92.55, Gemini 4 Neon 93.97 Macro F1) |
