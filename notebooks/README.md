@@ -7,3 +7,6 @@ Colab link: [shapesense_pipeline.ipynb on Colab](https://colab.research.google.c
 
 The T4 scores differ slightly from the recorded local run. Both are side by side in
 [`results/README.md`](../results/README.md) section 1.
+
+`shapesense_results.ipynb` only shows the saved results: tables, charts, confusion matrices and conclusions. It reads
+the files in [`results/`](../results/), trains nothing and runs in seconds.
