@@ -16,6 +16,10 @@ same 2,776 test images. Scores are test macro F1, mean ± standard deviation ove
 | Transformation | 89.13 ± 0.43 | 95.83 ± 0.31 | +6.70 |
 | Feature selection | 89.13 ± 0.43 | 96.31 ± 0.13 | +7.19 |
 
+![Test macro F1 after each data preparation step, from 89.13 to 96.31](figures/improvement_over_baseline/improvement_over_baseline.png)
+
+Redraw the figure with `python -m scripts.improvement_figure`.
+
 What each step is (code and details: [`scripts/improvement_table.py`](../scripts/improvement_table.py), numbers:
 [`improvement_table.csv`](improvement_table.csv), [`improvement_table.json`](improvement_table.json)):
 
