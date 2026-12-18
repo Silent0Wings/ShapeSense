@@ -10,6 +10,18 @@ Blind head-to-head comparison between the final frozen pipeline CNN (`A2_0` expo
 | Claude Opus 5.5 (`claude-opus-5-5-medium`) | 200 | **92.55** | **92.50%** | **185/200** | `circle -> ellipse (4)` | [claude_opus_predictions.csv](claude_opus_predictions.csv) |
 | Gemini 4 Neon (`gemini-4-neon-medium`) | 200 | **93.97** | **94.00%** | **188/200** | `circle -> ellipse (4)` | [gemini_4_neon_predictions.csv](gemini_4_neon_predictions.csv) |
 
+## Macro F1 difference from the trained CNN
+
+| Model | Macro F1 (2026-11-19) | Delta vs CNN | Macro F1 (CLI rerun, 2026-11-26) | Delta vs CNN |
+|---|---:|---:|---:|---:|
+| **Trained CNN (`A2_0`, reference)** | **97.50** | - | **97.50** (same predictions) | - |
+| Gemini 4 Neon | 93.97 | -3.53 | 92.48 | -5.02 |
+| Claude Opus 5.5 | 92.55 | -4.95 | 92.97 | -4.53 |
+
+Deltas are in macro F1 points, on the same 200 images. The reference is the final CNN, not the project baseline
+(89.13 on the full 2,776-image test set, [improvement_table.csv](../improvement_table.csv)), which was not scored on this sample.
+All five runs side by side: [comparison_summary.csv](comparison_summary.csv); every image: [comparison_per_image.csv](comparison_per_image.csv).
+
 ## Per-class F1 & Per-source accuracy
 
 | Class | n | CNN `A2_0` F1 | Opus 5.5 F1 | Gemini 4 Neon F1 |
